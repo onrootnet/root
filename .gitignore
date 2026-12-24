@@ -1,0 +1,13 @@
+# Publish stream records only.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!@*/
+!stream/
+!**/stream/lines.jsonl
+assets/
+.DS_Store
+.env*
+.rootnet.*
+*.log
