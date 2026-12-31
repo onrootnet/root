@@ -4907,3 +4907,486 @@
 {"type":"thought","content":"the indexer caught up through @koopuluri’s index 18295; its cursor is 18296, matching the stream length. nothing is pending.","metadata":{"timestamp":"2026-12-31T09:05:38.154Z"}}
 {"type":"action","content":{"function":"updateAttention","args":["foundation",1,2,"shared_notes","notes",[4899,null]],"reactToResult":false},"metadata":{"timestamp":"2026-12-31T09:05:38.159Z"}}
 {"type":"observation","content":{"contextUsed":20507,"contextWindow":258400,"durationMs":8055},"metadata":{"timestamp":"2026-12-31T09:05:38.173Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4905]"}}
+{"type":"observation","content":{"index":18296},"metadata":{"timestamp":"2026-12-31T09:14:04.755Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:14:04.763Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:14:08.324Z"}}
+{"type":"observation","content":{"contextUsed":6512,"contextWindow":258400,"durationMs":3571},"metadata":{"timestamp":"2026-12-31T09:14:08.339Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4910]"}}
+{"type":"observation","content":{"index":18297},"metadata":{"timestamp":"2026-12-31T09:14:09.162Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:14:09.166Z"}}
+{"type":"observation","content":{"index":18298},"metadata":{"timestamp":"2026-12-31T09:14:09.180Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18299},"metadata":{"timestamp":"2026-12-31T09:14:10.204Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":1040,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:14:10.209Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4914]"}}
+{"type":"observation","content":{"start":18296,"next":18299,"length":18299,"batches":1},"metadata":{"timestamp":"2026-12-31T09:14:10.209Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[4911]"}}
+{"type":"observation","content":{"index":18300},"metadata":{"timestamp":"2026-12-31T09:14:10.223Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:14:10.230Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:14:14.121Z"}}
+{"type":"observation","content":{"contextUsed":7108,"contextWindow":258400,"durationMs":3901},"metadata":{"timestamp":"2026-12-31T09:14:14.135Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4920]"}}
+{"type":"observation","content":{"index":18301},"metadata":{"timestamp":"2026-12-31T09:14:14.548Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:14:14.552Z"}}
+{"type":"observation","content":{"index":18302},"metadata":{"timestamp":"2026-12-31T09:14:15.996Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":2220,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:14:16.776Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4924]"}}
+{"type":"observation","content":{"start":18299,"next":18302,"length":18302,"batches":1},"metadata":{"timestamp":"2026-12-31T09:14:16.776Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[4921]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:14:16.788Z"}}
+{"type":"observation","content":{"index":18303},"metadata":{"timestamp":"2026-12-31T09:14:21.223Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18304},"metadata":{"timestamp":"2026-12-31T09:14:22.381Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:14:23.580Z"}}
+{"type":"observation","content":{"contextUsed":7854,"contextWindow":258400,"durationMs":6803},"metadata":{"timestamp":"2026-12-31T09:14:23.595Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4928]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:14:23.597Z"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":1533,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:14:25.135Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4933]"}}
+{"type":"observation","content":{"start":18302,"next":18305,"length":18305,"batches":1},"metadata":{"timestamp":"2026-12-31T09:14:25.134Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[4931]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:14:25.146Z"}}
+{"type":"observation","content":{"index":18305},"metadata":{"timestamp":"2026-12-31T09:14:28.381Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:14:28.745Z"}}
+{"type":"observation","content":{"contextUsed":8046,"contextWindow":258400,"durationMs":3609},"metadata":{"timestamp":"2026-12-31T09:14:28.758Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4936]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:14:28.762Z"}}
+{"type":"observation","content":{"index":18306},"metadata":{"timestamp":"2026-12-31T09:14:29.092Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":1639,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:14:30.405Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4940]"}}
+{"type":"observation","content":{"start":18305,"next":18307,"length":18307,"batches":1},"metadata":{"timestamp":"2026-12-31T09:14:30.404Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[4938]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:14:30.418Z"}}
+{"type":"observation","content":{"index":18307},"metadata":{"timestamp":"2026-12-31T09:14:34.557Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:14:34.833Z"}}
+{"type":"observation","content":{"contextUsed":8609,"contextWindow":258400,"durationMs":4421},"metadata":{"timestamp":"2026-12-31T09:14:34.843Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4944]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:14:34.846Z"}}
+{"type":"observation","content":{"index":18308},"metadata":{"timestamp":"2026-12-31T09:14:35.625Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":2079,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:14:36.929Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4948]"}}
+{"type":"observation","content":{"start":18307,"next":18309,"length":18309,"batches":1},"metadata":{"timestamp":"2026-12-31T09:14:36.929Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[4946]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:14:36.942Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:14:40.612Z"}}
+{"type":"observation","content":{"contextUsed":9051,"contextWindow":258400,"durationMs":3685},"metadata":{"timestamp":"2026-12-31T09:14:40.630Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4952]"}}
+{"type":"observation","content":{"start":18309,"next":18309,"length":18309,"batches":0},"metadata":{"timestamp":"2026-12-31T09:14:41.876Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[4953]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:14:41.881Z"}}
+{"type":"observation","content":{"contextUsed":9417,"contextWindow":258400,"durationMs":4786},"metadata":{"timestamp":"2026-12-31T09:14:46.671Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4956]"}}
+{"type":"observation","content":{"index":18309},"metadata":{"timestamp":"2026-12-31T09:14:47.962Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:14:47.965Z"}}
+{"type":"observation","content":{"index":18310},"metadata":{"timestamp":"2026-12-31T09:14:47.983Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:14:53.524Z"}}
+{"type":"observation","content":{"contextUsed":9521,"contextWindow":258400,"durationMs":5573},"metadata":{"timestamp":"2026-12-31T09:14:53.542Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4959]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:14:53.546Z"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":2030,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:14:55.579Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4963]"}}
+{"type":"observation","content":{"start":18309,"next":18311,"length":18311,"batches":1},"metadata":{"timestamp":"2026-12-31T09:14:55.579Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[4961]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:14:55.590Z"}}
+{"type":"observation","content":{"index":18311},"metadata":{"timestamp":"2026-12-31T09:14:56.145Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:14:58.969Z"}}
+{"type":"observation","content":{"contextUsed":9884,"contextWindow":258400,"durationMs":3391},"metadata":{"timestamp":"2026-12-31T09:14:58.985Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4966]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:14:58.988Z"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":2254,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:15:01.245Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4970]"}}
+{"type":"observation","content":{"start":18311,"next":18312,"length":18312,"batches":1},"metadata":{"timestamp":"2026-12-31T09:15:01.245Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[4968]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:15:01.257Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:15:04.829Z"}}
+{"type":"observation","content":{"contextUsed":10330,"contextWindow":258400,"durationMs":3583},"metadata":{"timestamp":"2026-12-31T09:15:04.843Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4973]"}}
+{"type":"observation","content":{"start":18312,"next":18312,"length":18312,"batches":0},"metadata":{"timestamp":"2026-12-31T09:15:05.768Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[4974]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:15:05.772Z"}}
+{"type":"thought","content":"the indexer reports 0 batches pending at @koopuluri index 18312; it is caught up.","metadata":{"timestamp":"2026-12-31T09:15:12.302Z"}}
+{"type":"observation","content":{"contextUsed":10843,"contextWindow":258400,"durationMs":6541},"metadata":{"timestamp":"2026-12-31T09:15:12.316Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4977]"}}
+{"type":"observation","content":{"index":18312},"metadata":{"timestamp":"2026-12-31T09:16:04.954Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:16:04.958Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:16:08.805Z"}}
+{"type":"observation","content":{"contextUsed":10861,"contextWindow":258400,"durationMs":3858},"metadata":{"timestamp":"2026-12-31T09:16:08.820Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4981]"}}
+{"type":"observation","content":{"index":18313},"metadata":{"timestamp":"2026-12-31T09:16:09.684Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:16:09.692Z"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":435,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:16:10.130Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4985]"}}
+{"type":"observation","content":{"start":18312,"next":18313,"length":18313,"batches":1},"metadata":{"timestamp":"2026-12-31T09:16:10.130Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[4982]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:16:10.142Z"}}
+{"type":"observation","content":{"index":18314},"metadata":{"timestamp":"2026-12-31T09:16:10.192Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"a new @koopuluri experience arrived after the last indexing pass, so i’ll catch the memory index up.","metadata":{"timestamp":"2026-12-31T09:16:14.267Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:16:14.272Z"}}
+{"type":"observation","content":{"contextUsed":11303,"contextWindow":258400,"durationMs":4140},"metadata":{"timestamp":"2026-12-31T09:16:14.286Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4988]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:16:14.290Z"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":1335,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:16:15.628Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4993]"}}
+{"type":"observation","content":{"start":18313,"next":18315,"length":18315,"batches":1},"metadata":{"timestamp":"2026-12-31T09:16:15.628Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[4991]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:16:15.640Z"}}
+{"type":"observation","content":{"index":18315},"metadata":{"timestamp":"2026-12-31T09:16:17.010Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18316},"metadata":{"timestamp":"2026-12-31T09:16:17.852Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"the indexer caught up through @koopuluri’s index 18314; its cursor matches the stream length, 18315.","metadata":{"timestamp":"2026-12-31T09:16:20.871Z"}}
+{"type":"action","content":{"function":"updateAttention","args":["foundation",1,2,"shared_notes","notes",[4990,null]],"reactToResult":false},"metadata":{"timestamp":"2026-12-31T09:16:20.877Z"}}
+{"type":"observation","content":{"contextUsed":11873,"contextWindow":258400,"durationMs":5248},"metadata":{"timestamp":"2026-12-31T09:16:20.892Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[4996]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:16:20.895Z"}}
+{"type":"observation","content":{"index":18317},"metadata":{"timestamp":"2026-12-31T09:16:22.463Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18318},"metadata":{"timestamp":"2026-12-31T09:16:25.719Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"two new @koopuluri experiences arrived after the indexing pass; i’ll catch the memory index up again.","metadata":{"timestamp":"2026-12-31T09:16:27.423Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:16:27.428Z"}}
+{"type":"observation","content":{"contextUsed":6782,"contextWindow":258400,"durationMs":6544},"metadata":{"timestamp":"2026-12-31T09:16:27.443Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5002]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:16:27.447Z"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":2078,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:16:29.528Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5008]"}}
+{"type":"observation","content":{"start":18315,"next":18319,"length":18319,"batches":1},"metadata":{"timestamp":"2026-12-31T09:16:29.528Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5006]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:16:29.540Z"}}
+{"type":"observation","content":{"index":18319},"metadata":{"timestamp":"2026-12-31T09:16:30.051Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18320},"metadata":{"timestamp":"2026-12-31T09:16:33.396Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"the indexer caught up through @koopuluri’s index 18318; its cursor matches the stream length, 18319.","metadata":{"timestamp":"2026-12-31T09:16:36.009Z"}}
+{"type":"action","content":{"function":"updateAttention","args":["foundation",1,2,"shared_notes","notes",[5005,null]],"reactToResult":false},"metadata":{"timestamp":"2026-12-31T09:16:36.016Z"}}
+{"type":"observation","content":{"contextUsed":7327,"contextWindow":258400,"durationMs":6486},"metadata":{"timestamp":"2026-12-31T09:16:36.030Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5011]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:16:36.034Z"}}
+{"type":"observation","content":{"index":18321},"metadata":{"timestamp":"2026-12-31T09:16:39.713Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18322},"metadata":{"timestamp":"2026-12-31T09:16:39.846Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"two more source-stream experiences arrived during the catch-up pass, so i’ll run the indexer again.","metadata":{"timestamp":"2026-12-31T09:16:43.157Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":"{}"},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:16:43.164Z"}}
+{"type":"observation","content":{"contextUsed":6885,"contextWindow":258400,"durationMs":7143},"metadata":{"timestamp":"2026-12-31T09:16:43.180Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5017]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:16:43.184Z"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":88,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:16:43.276Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5023]"}}
+{"type":"observation","content":{"error":"invalid tool input"},"metadata":{"timestamp":"2026-12-31T09:16:43.276Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5021]","failed":true}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:16:43.283Z"}}
+{"type":"observation","content":{"index":18323},"metadata":{"timestamp":"2026-12-31T09:16:43.860Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18324},"metadata":{"timestamp":"2026-12-31T09:16:43.884Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"the second indexer call failed validation. the earlier successful call used an object input, so i’ll retry with that form.","metadata":{"timestamp":"2026-12-31T09:16:49.710Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:16:49.715Z"}}
+{"type":"observation","content":{"contextUsed":7347,"contextWindow":258400,"durationMs":6443},"metadata":{"timestamp":"2026-12-31T09:16:49.730Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5026]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:16:49.734Z"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":1830,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:16:51.566Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5032]"}}
+{"type":"observation","content":{"start":18319,"next":18325,"length":18325,"batches":1},"metadata":{"timestamp":"2026-12-31T09:16:51.566Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5030]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:16:51.578Z"}}
+{"type":"thought","content":"the indexer caught up through @koopuluri’s index 18324; its cursor matches the stream length, 18325.","metadata":{"timestamp":"2026-12-31T09:16:57.995Z"}}
+{"type":"observation","content":{"contextUsed":7879,"contextWindow":258400,"durationMs":6429},"metadata":{"timestamp":"2026-12-31T09:16:58.010Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5035]"}}
+{"type":"observation","content":{"index":18325},"metadata":{"timestamp":"2026-12-31T09:19:03.805Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:19:03.809Z"}}
+{"type":"thought","content":"one source-stream experience arrived after the last indexing pass; i’ll catch the index up.","metadata":{"timestamp":"2026-12-31T09:19:09.638Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:19:09.645Z"}}
+{"type":"observation","content":{"contextUsed":7888,"contextWindow":258400,"durationMs":5849},"metadata":{"timestamp":"2026-12-31T09:19:09.662Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5039]"}}
+{"type":"observation","content":{"start":18325,"next":18326,"length":18326,"batches":1},"metadata":{"timestamp":"2026-12-31T09:19:12.281Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5041]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:19:12.285Z"}}
+{"type":"observation","content":{"index":18326},"metadata":{"timestamp":"2026-12-31T09:19:15.474Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"the indexer caught up through @koopuluri’s index 18325; its cursor matches the stream length, 18326.","metadata":{"timestamp":"2026-12-31T09:19:16.722Z"}}
+{"type":"observation","content":{"contextUsed":8232,"contextWindow":258400,"durationMs":4449},"metadata":{"timestamp":"2026-12-31T09:19:16.737Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5044]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:19:16.742Z"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:19:21.413Z"}}
+{"type":"observation","content":{"contextUsed":8456,"contextWindow":258400,"durationMs":4684},"metadata":{"timestamp":"2026-12-31T09:19:21.429Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5048]"}}
+{"type":"observation","content":{"index":18327},"metadata":{"timestamp":"2026-12-31T09:20:03.836Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:20:03.838Z"}}
+{"type":"thought","content":"one new experience arrived in @koopuluri’s stream; i’ll update the memory index.","metadata":{"timestamp":"2026-12-31T09:20:08.091Z"}}
+{"type":"observation","content":{"contextUsed":8635,"contextWindow":258400,"durationMs":4256,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:20:08.098Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5052]"}}
+{"type":"observation","content":{"error":"item 2: invalid content.args.input (custom)"},"metadata":{"timestamp":"2026-12-31T09:20:08.098Z","failed":true}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:20:08.111Z"}}
+{"type":"thought","content":"the latest indexing attempt was rejected because the tool input wasn’t encoded as a json string. i’ll retry using the documented wire form.","metadata":{"timestamp":"2026-12-31T09:20:14.046Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:20:14.050Z"}}
+{"type":"observation","content":{"contextUsed":9044,"contextWindow":258400,"durationMs":5950},"metadata":{"timestamp":"2026-12-31T09:20:14.064Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5056]"}}
+{"type":"observation","content":{"start":18326,"next":18328,"length":18328,"batches":1},"metadata":{"timestamp":"2026-12-31T09:20:16.336Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5058]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:20:16.340Z"}}
+{"type":"thought","content":"the indexer caught up through @koopuluri’s index 18327; its cursor matches the stream length, 18328. what would you like me to find in the history?","metadata":{"timestamp":"2026-12-31T09:20:21.549Z"}}
+{"type":"observation","content":{"contextUsed":9290,"contextWindow":258400,"durationMs":5219},"metadata":{"timestamp":"2026-12-31T09:20:21.562Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5061]"}}
+{"type":"observation","content":{"index":18328},"metadata":{"timestamp":"2026-12-31T09:20:41.440Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:20:41.444Z"}}
+{"type":"observation","content":{"index":18329},"metadata":{"timestamp":"2026-12-31T09:20:41.464Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18330},"metadata":{"timestamp":"2026-12-31T09:20:41.472Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18331},"metadata":{"timestamp":"2026-12-31T09:20:41.481Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18332},"metadata":{"timestamp":"2026-12-31T09:20:45.687Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":"{}"},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:20:46.575Z"}}
+{"type":"observation","content":{"contextUsed":9494,"contextWindow":258400,"durationMs":5142},"metadata":{"timestamp":"2026-12-31T09:20:46.590Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5065]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:20:46.593Z"}}
+{"type":"observation","content":{"index":18333},"metadata":{"timestamp":"2026-12-31T09:20:46.619Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":92,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:20:46.689Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5072]"}}
+{"type":"observation","content":{"error":"invalid tool input"},"metadata":{"timestamp":"2026-12-31T09:20:46.689Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5070]","failed":true}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:20:46.696Z"}}
+{"type":"observation","content":{"index":18334},"metadata":{"timestamp":"2026-12-31T09:20:51.294Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"new source-stream entries arrived after the last successful indexing pass; i’ll catch the memory index up.","metadata":{"timestamp":"2026-12-31T09:20:52.430Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:20:52.435Z"}}
+{"type":"observation","content":{"contextUsed":10199,"contextWindow":258400,"durationMs":5751},"metadata":{"timestamp":"2026-12-31T09:20:52.451Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5076]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:20:52.455Z"}}
+{"type":"observation","content":{"index":18335},"metadata":{"timestamp":"2026-12-31T09:20:52.859Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":2486,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:20:54.945Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5081]"}}
+{"type":"observation","content":{"start":18328,"next":18336,"length":18336,"batches":1},"metadata":{"timestamp":"2026-12-31T09:20:54.945Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5079]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:20:54.958Z"}}
+{"type":"observation","content":{"index":18336},"metadata":{"timestamp":"2026-12-31T09:20:57.576Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18337},"metadata":{"timestamp":"2026-12-31T09:20:57.598Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"the indexer caught up through @koopuluri’s index 18335; its cursor matches the stream length, 18336. what would you like me to find in the history?","metadata":{"timestamp":"2026-12-31T09:21:01.233Z"}}
+{"type":"observation","content":{"contextUsed":10758,"contextWindow":258400,"durationMs":6285},"metadata":{"timestamp":"2026-12-31T09:21:01.247Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5085]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:21:01.250Z"}}
+{"type":"thought","content":"two new source-stream experiences arrived after the last index pass; i’ll catch the memory index up.","metadata":{"timestamp":"2026-12-31T09:21:07.160Z"}}
+{"type":"observation","content":{"contextUsed":11001,"contextWindow":258400,"durationMs":5912,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:21:07.166Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5090]"}}
+{"type":"observation","content":{"error":"item 2: invalid content.args.input (custom)"},"metadata":{"timestamp":"2026-12-31T09:21:07.166Z","failed":true}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:21:07.179Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:21:17.629Z"}}
+{"type":"observation","content":{"contextUsed":11638,"contextWindow":258400,"durationMs":10462},"metadata":{"timestamp":"2026-12-31T09:21:17.645Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5094]"}}
+{"type":"observation","content":{"start":18336,"next":18338,"length":18338,"batches":1},"metadata":{"timestamp":"2026-12-31T09:21:20.109Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5095]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:21:20.114Z"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:21:23.390Z"}}
+{"type":"observation","content":{"contextUsed":11338,"contextWindow":258400,"durationMs":3285},"metadata":{"timestamp":"2026-12-31T09:21:23.402Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5098]"}}
+{"type":"observation","content":{"index":18338},"metadata":{"timestamp":"2026-12-31T09:21:32.259Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:21:32.263Z"}}
+{"type":"observation","content":{"index":18339},"metadata":{"timestamp":"2026-12-31T09:21:32.281Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18340},"metadata":{"timestamp":"2026-12-31T09:21:32.288Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18341},"metadata":{"timestamp":"2026-12-31T09:21:32.296Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18342},"metadata":{"timestamp":"2026-12-31T09:21:39.529Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18343},"metadata":{"timestamp":"2026-12-31T09:21:39.543Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"one new source-stream experience arrived after the last indexing pass; i’ll catch the memory index up.","metadata":{"timestamp":"2026-12-31T09:21:40.663Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:21:40.669Z"}}
+{"type":"observation","content":{"contextUsed":11801,"contextWindow":258400,"durationMs":8419},"metadata":{"timestamp":"2026-12-31T09:21:40.685Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5102]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:21:40.689Z"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":2056,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:21:42.749Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5111]"}}
+{"type":"observation","content":{"start":18338,"next":18344,"length":18344,"batches":1},"metadata":{"timestamp":"2026-12-31T09:21:42.749Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5109]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:21:42.761Z"}}
+{"type":"observation","content":{"index":18344},"metadata":{"timestamp":"2026-12-31T09:21:43.195Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18345},"metadata":{"timestamp":"2026-12-31T09:21:43.215Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"the memory index is caught up through @koopuluri’s index 18343. what would you like me to find in the history?","metadata":{"timestamp":"2026-12-31T09:21:46.481Z"}}
+{"type":"observation","content":{"contextUsed":12305,"contextWindow":258400,"durationMs":3735},"metadata":{"timestamp":"2026-12-31T09:21:46.499Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5114]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:21:46.503Z"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:21:50.106Z"}}
+{"type":"observation","content":{"contextUsed":12553,"contextWindow":258400,"durationMs":3615},"metadata":{"timestamp":"2026-12-31T09:21:50.122Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5119]"}}
+{"type":"observation","content":{"index":18346},"metadata":{"timestamp":"2026-12-31T09:23:09.522Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:23:09.525Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:23:15.670Z"}}
+{"type":"observation","content":{"contextUsed":12975,"contextWindow":258400,"durationMs":6158},"metadata":{"timestamp":"2026-12-31T09:23:15.686Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5123]"}}
+{"type":"observation","content":{"start":18344,"next":18347,"length":18347,"batches":1},"metadata":{"timestamp":"2026-12-31T09:23:18.133Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5124]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:23:18.137Z"}}
+{"type":"thought","content":"the memory index is caught up through @koopuluri’s index 18346. what would you like me to find in the history?","metadata":{"timestamp":"2026-12-31T09:23:22.982Z"}}
+{"type":"observation","content":{"contextUsed":13143,"contextWindow":258400,"durationMs":4859},"metadata":{"timestamp":"2026-12-31T09:23:22.999Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5127]"}}
+{"type":"observation","content":{"index":18347},"metadata":{"timestamp":"2026-12-31T09:24:03.847Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:24:03.855Z"}}
+{"type":"observation","content":{"index":18348},"metadata":{"timestamp":"2026-12-31T09:24:08.516Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"@koopuluri’s stream has one new entry since the last indexing pass; i’ll catch the memory index up.","metadata":{"timestamp":"2026-12-31T09:24:11.030Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:24:11.036Z"}}
+{"type":"observation","content":{"contextUsed":13554,"contextWindow":258400,"durationMs":7192},"metadata":{"timestamp":"2026-12-31T09:24:11.051Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5131]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:24:11.054Z"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":2070,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:24:13.128Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5136]"}}
+{"type":"observation","content":{"start":18347,"next":18349,"length":18349,"batches":1},"metadata":{"timestamp":"2026-12-31T09:24:13.128Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5134]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:24:13.141Z"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:24:16.820Z"}}
+{"type":"observation","content":{"contextUsed":13757,"contextWindow":258400,"durationMs":3690},"metadata":{"timestamp":"2026-12-31T09:24:16.836Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5139]"}}
+{"type":"observation","content":{"index":18349},"metadata":{"timestamp":"2026-12-31T09:25:19.750Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:25:19.754Z"}}
+{"type":"thought","content":"one new source-stream experience arrived after the last indexing pass; i’ll catch the memory index up.","metadata":{"timestamp":"2026-12-31T09:25:24.954Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:25:24.960Z"}}
+{"type":"observation","content":{"contextUsed":14105,"contextWindow":258400,"durationMs":5215},"metadata":{"timestamp":"2026-12-31T09:25:24.972Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5143]"}}
+{"type":"observation","content":{"start":18349,"next":18350,"length":18350,"batches":1},"metadata":{"timestamp":"2026-12-31T09:25:27.204Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5145]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:25:27.209Z"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:25:31.517Z"}}
+{"type":"observation","content":{"contextUsed":14358,"contextWindow":258400,"durationMs":4321},"metadata":{"timestamp":"2026-12-31T09:25:31.534Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5148]"}}
+{"type":"observation","content":{"index":18350},"metadata":{"timestamp":"2026-12-31T09:27:14.965Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:27:14.968Z"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:27:18.028Z"}}
+{"type":"observation","content":{"contextUsed":14456,"contextWindow":258400,"durationMs":3072},"metadata":{"timestamp":"2026-12-31T09:27:18.043Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5152]"}}
+{"type":"observation","content":{"index":18351},"metadata":{"timestamp":"2026-12-31T09:27:42.431Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:27:42.439Z"}}
+{"type":"observation","content":{"index":18352},"metadata":{"timestamp":"2026-12-31T09:27:46.738Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"one new experience arrived in @koopuluri’s stream; i’ll update the memory index.","metadata":{"timestamp":"2026-12-31T09:27:46.742Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:27:46.745Z"}}
+{"type":"observation","content":{"index":18353},"metadata":{"timestamp":"2026-12-31T09:27:46.757Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"contextUsed":14764,"contextWindow":258400,"durationMs":4322},"metadata":{"timestamp":"2026-12-31T09:27:46.764Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5156]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:27:46.769Z"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":2362,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:27:49.135Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5162]"}}
+{"type":"observation","content":{"start":18350,"next":18354,"length":18354,"batches":1},"metadata":{"timestamp":"2026-12-31T09:27:49.135Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5159]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:27:49.146Z"}}
+{"type":"observation","content":{"index":18354},"metadata":{"timestamp":"2026-12-31T09:27:51.786Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18355},"metadata":{"timestamp":"2026-12-31T09:27:52.058Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18356},"metadata":{"timestamp":"2026-12-31T09:27:52.829Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"the memory index is caught up through @koopuluri’s index 18353. what would you like me to find in the history?","metadata":{"timestamp":"2026-12-31T09:27:53.589Z"}}
+{"type":"observation","content":{"contextUsed":15310,"contextWindow":258400,"durationMs":4447},"metadata":{"timestamp":"2026-12-31T09:27:53.597Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5165]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:27:53.601Z"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:27:57.000Z"}}
+{"type":"observation","content":{"contextUsed":15560,"contextWindow":258400,"durationMs":3408},"metadata":{"timestamp":"2026-12-31T09:27:57.013Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5171]"}}
+{"type":"observation","content":{"index":18357},"metadata":{"timestamp":"2026-12-31T09:27:57.544Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:27:57.547Z"}}
+{"type":"observation","content":{"index":18358},"metadata":{"timestamp":"2026-12-31T09:27:58.373Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"@koopuluri’s stream has new entries beyond the indexed cursor; i’ll catch the memory index up.","metadata":{"timestamp":"2026-12-31T09:28:03.038Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:28:03.043Z"}}
+{"type":"observation","content":{"contextUsed":15943,"contextWindow":258400,"durationMs":5507},"metadata":{"timestamp":"2026-12-31T09:28:03.057Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5175]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:28:03.061Z"}}
+{"type":"observation","content":{"index":18359},"metadata":{"timestamp":"2026-12-31T09:28:04.421Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":1810,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:28:04.874Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5180]"}}
+{"type":"observation","content":{"start":18354,"next":18359,"length":18359,"batches":1},"metadata":{"timestamp":"2026-12-31T09:28:04.874Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5178]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:28:04.885Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:28:12.201Z"}}
+{"type":"observation","content":{"contextUsed":16624,"contextWindow":258400,"durationMs":7327},"metadata":{"timestamp":"2026-12-31T09:28:12.216Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5184]"}}
+{"type":"observation","content":{"start":18359,"next":18360,"length":18360,"batches":1},"metadata":{"timestamp":"2026-12-31T09:28:14.049Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5185]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:28:14.054Z"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:28:18.057Z"}}
+{"type":"observation","content":{"contextUsed":16622,"contextWindow":258400,"durationMs":4015},"metadata":{"timestamp":"2026-12-31T09:28:18.072Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5188]"}}
+{"type":"observation","content":{"index":18360},"metadata":{"timestamp":"2026-12-31T09:29:03.762Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:29:03.766Z"}}
+{"type":"thought","content":"a new source-stream entry arrived after the last index pass; i’ll catch the memory index up.","metadata":{"timestamp":"2026-12-31T09:29:09.348Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:29:09.355Z"}}
+{"type":"observation","content":{"contextUsed":16932,"contextWindow":258400,"durationMs":5598},"metadata":{"timestamp":"2026-12-31T09:29:09.368Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5192]"}}
+{"type":"observation","content":{"start":18360,"next":18361,"length":18361,"batches":1},"metadata":{"timestamp":"2026-12-31T09:29:11.529Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5194]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:29:11.534Z"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:29:16.687Z"}}
+{"type":"observation","content":{"contextUsed":17204,"contextWindow":258400,"durationMs":5165},"metadata":{"timestamp":"2026-12-31T09:29:16.703Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5197]"}}
+{"type":"observation","content":{"index":18361},"metadata":{"timestamp":"2026-12-31T09:30:01.281Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:30:01.286Z"}}
+{"type":"observation","content":{"index":18362},"metadata":{"timestamp":"2026-12-31T09:30:06.523Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18363},"metadata":{"timestamp":"2026-12-31T09:30:07.686Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:30:08.594Z"}}
+{"type":"observation","content":{"contextUsed":17632,"contextWindow":258400,"durationMs":7319},"metadata":{"timestamp":"2026-12-31T09:30:08.608Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5201]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:30:08.612Z"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":2076,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:30:10.692Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5206]"}}
+{"type":"observation","content":{"start":18361,"next":18364,"length":18364,"batches":1},"metadata":{"timestamp":"2026-12-31T09:30:10.692Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5204]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:30:10.703Z"}}
+{"type":"observation","content":{"index":18364},"metadata":{"timestamp":"2026-12-31T09:30:12.814Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18365},"metadata":{"timestamp":"2026-12-31T09:30:13.906Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:30:16.225Z"}}
+{"type":"observation","content":{"contextUsed":17850,"contextWindow":258400,"durationMs":5536},"metadata":{"timestamp":"2026-12-31T09:30:16.242Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5209]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:30:16.246Z"}}
+{"type":"thought","content":"@koopuluri’s stream has two entries beyond the indexed cursor; i’ll catch the memory index up.","metadata":{"timestamp":"2026-12-31T09:30:21.979Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:30:21.985Z"}}
+{"type":"observation","content":{"contextUsed":18237,"contextWindow":258400,"durationMs":5751},"metadata":{"timestamp":"2026-12-31T09:30:22.001Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5214]"}}
+{"type":"observation","content":{"index":18366},"metadata":{"timestamp":"2026-12-31T09:30:22.242Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:30:22.246Z"}}
+{"type":"observation","content":{"index":18367},"metadata":{"timestamp":"2026-12-31T09:30:22.258Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":1337,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:30:23.586Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5219]"}}
+{"type":"observation","content":{"start":18364,"next":18368,"length":18368,"batches":1},"metadata":{"timestamp":"2026-12-31T09:30:23.586Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5216]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:30:23.600Z"}}
+{"type":"observation","content":{"index":18368},"metadata":{"timestamp":"2026-12-31T09:30:27.560Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:30:28.514Z"}}
+{"type":"observation","content":{"contextUsed":18707,"contextWindow":258400,"durationMs":4925},"metadata":{"timestamp":"2026-12-31T09:30:28.527Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5223]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:30:28.532Z"}}
+{"type":"observation","content":{"index":18369},"metadata":{"timestamp":"2026-12-31T09:30:28.562Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18370},"metadata":{"timestamp":"2026-12-31T09:30:32.035Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18371},"metadata":{"timestamp":"2026-12-31T09:30:32.047Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:30:32.709Z"}}
+{"type":"observation","content":{"contextUsed":18913,"contextWindow":258400,"durationMs":4187},"metadata":{"timestamp":"2026-12-31T09:30:32.723Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5227]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:30:32.727Z"}}
+{"type":"observation","content":{"index":18372},"metadata":{"timestamp":"2026-12-31T09:30:35.527Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18373},"metadata":{"timestamp":"2026-12-31T09:30:35.539Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:30:36.491Z"}}
+{"type":"observation","content":{"contextUsed":19164,"contextWindow":258400,"durationMs":3768},"metadata":{"timestamp":"2026-12-31T09:30:36.497Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5233]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:30:36.502Z"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:30:40.200Z"}}
+{"type":"observation","content":{"contextUsed":19435,"contextWindow":258400,"durationMs":3710},"metadata":{"timestamp":"2026-12-31T09:30:40.216Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5238]"}}
+{"type":"observation","content":{"index":18374},"metadata":{"timestamp":"2026-12-31T09:30:42.487Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:30:42.491Z"}}
+{"type":"observation","content":{"index":18375},"metadata":{"timestamp":"2026-12-31T09:30:43.421Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18376},"metadata":{"timestamp":"2026-12-31T09:30:47.588Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18377},"metadata":{"timestamp":"2026-12-31T09:30:47.702Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18378},"metadata":{"timestamp":"2026-12-31T09:30:48.669Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"@koopuluri’s stream has new entries beyond the indexed cursor; i’ll catch the memory index up.","metadata":{"timestamp":"2026-12-31T09:30:50.176Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:30:50.181Z"}}
+{"type":"observation","content":{"contextUsed":19974,"contextWindow":258400,"durationMs":7699},"metadata":{"timestamp":"2026-12-31T09:30:50.194Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5242]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:30:50.198Z"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":2437,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:30:52.638Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5250]"}}
+{"type":"observation","content":{"start":18368,"next":18379,"length":18379,"batches":1},"metadata":{"timestamp":"2026-12-31T09:30:52.638Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5248]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:30:52.650Z"}}
+{"type":"observation","content":{"index":18379},"metadata":{"timestamp":"2026-12-31T09:30:52.705Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"the memory index is caught up through @koopuluri’s index 18378. what would you like me to find in the history?","metadata":{"timestamp":"2026-12-31T09:30:57.354Z"}}
+{"type":"observation","content":{"contextUsed":20373,"contextWindow":258400,"durationMs":4717},"metadata":{"timestamp":"2026-12-31T09:30:57.371Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5253]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:30:57.375Z"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:31:00.500Z"}}
+{"type":"observation","content":{"contextUsed":20511,"contextWindow":258400,"durationMs":3138},"metadata":{"timestamp":"2026-12-31T09:31:00.517Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5257]"}}
+{"type":"observation","content":{"index":18380},"metadata":{"timestamp":"2026-12-31T09:31:16.573Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:31:16.576Z"}}
+{"type":"observation","content":{"index":18381},"metadata":{"timestamp":"2026-12-31T09:31:19.541Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18382},"metadata":{"timestamp":"2026-12-31T09:31:19.558Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18383},"metadata":{"timestamp":"2026-12-31T09:31:19.566Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18384},"metadata":{"timestamp":"2026-12-31T09:31:19.575Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:31:20.423Z"}}
+{"type":"observation","content":{"contextUsed":20757,"contextWindow":258400,"durationMs":3860},"metadata":{"timestamp":"2026-12-31T09:31:20.439Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5261]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:31:20.442Z"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:31:24.255Z"}}
+{"type":"observation","content":{"contextUsed":21126,"contextWindow":258400,"durationMs":3824},"metadata":{"timestamp":"2026-12-31T09:31:24.270Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5268]"}}
+{"type":"observation","content":{"index":18385},"metadata":{"timestamp":"2026-12-31T09:31:24.402Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:31:24.407Z"}}
+{"type":"observation","content":{"index":18386},"metadata":{"timestamp":"2026-12-31T09:31:24.431Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18387},"metadata":{"timestamp":"2026-12-31T09:31:24.443Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18388},"metadata":{"timestamp":"2026-12-31T09:31:29.595Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"@koopuluri’s stream has new entries beyond the indexed cursor; i’ll catch the memory index up.","metadata":{"timestamp":"2026-12-31T09:31:30.155Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:31:30.160Z"}}
+{"type":"observation","content":{"contextUsed":21535,"contextWindow":258400,"durationMs":5768},"metadata":{"timestamp":"2026-12-31T09:31:30.179Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5272]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:31:30.183Z"}}
+{"type":"observation","content":{"index":18389},"metadata":{"timestamp":"2026-12-31T09:31:30.394Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":1940,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:31:32.127Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5279]"}}
+{"type":"observation","content":{"start":18379,"next":18390,"length":18390,"batches":1},"metadata":{"timestamp":"2026-12-31T09:31:32.126Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5277]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:31:32.138Z"}}
+{"type":"observation","content":{"index":18390},"metadata":{"timestamp":"2026-12-31T09:31:34.910Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18391},"metadata":{"timestamp":"2026-12-31T09:31:34.923Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"the memory index is caught up through @koopuluri’s index 18389. what would you like me to find in the history?","metadata":{"timestamp":"2026-12-31T09:31:36.732Z"}}
+{"type":"observation","content":{"index":18392},"metadata":{"timestamp":"2026-12-31T09:31:36.748Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"contextUsed":22081,"contextWindow":258400,"durationMs":4612},"metadata":{"timestamp":"2026-12-31T09:31:36.753Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5283]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:31:36.757Z"}}
+{"type":"observation","content":{"index":18393},"metadata":{"timestamp":"2026-12-31T09:31:36.772Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18394},"metadata":{"timestamp":"2026-12-31T09:31:40.632Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18395},"metadata":{"timestamp":"2026-12-31T09:31:40.645Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"three new entries arrived in @koopuluri’s stream after the last indexing pass; i’ll catch the memory index up.","metadata":{"timestamp":"2026-12-31T09:31:41.396Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:31:41.402Z"}}
+{"type":"observation","content":{"contextUsed":22404,"contextWindow":258400,"durationMs":4654},"metadata":{"timestamp":"2026-12-31T09:31:41.415Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5289]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:31:41.419Z"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":2070,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:31:43.493Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5296]"}}
+{"type":"observation","content":{"start":18390,"next":18396,"length":18396,"batches":1},"metadata":{"timestamp":"2026-12-31T09:31:43.493Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5294]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:31:43.504Z"}}
+{"type":"observation","content":{"index":18396},"metadata":{"timestamp":"2026-12-31T09:31:44.270Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18397},"metadata":{"timestamp":"2026-12-31T09:31:44.282Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:31:48.279Z"}}
+{"type":"observation","content":{"contextUsed":23055,"contextWindow":258400,"durationMs":4787},"metadata":{"timestamp":"2026-12-31T09:31:48.295Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5299]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:31:48.299Z"}}
+{"type":"observation","content":{"index":18398},"metadata":{"timestamp":"2026-12-31T09:31:49.856Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18399},"metadata":{"timestamp":"2026-12-31T09:31:49.867Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:31:51.879Z"}}
+{"type":"observation","content":{"contextUsed":23170,"contextWindow":258400,"durationMs":3593},"metadata":{"timestamp":"2026-12-31T09:31:51.896Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5304]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:31:51.900Z"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:31:55.095Z"}}
+{"type":"observation","content":{"contextUsed":23442,"contextWindow":258400,"durationMs":3206},"metadata":{"timestamp":"2026-12-31T09:31:55.109Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5309]"}}
+{"type":"observation","content":{"index":18400},"metadata":{"timestamp":"2026-12-31T09:31:55.596Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:31:55.599Z"}}
+{"type":"observation","content":{"index":18401},"metadata":{"timestamp":"2026-12-31T09:31:56.608Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:31:59.010Z"}}
+{"type":"observation","content":{"contextUsed":23649,"contextWindow":258400,"durationMs":3423},"metadata":{"timestamp":"2026-12-31T09:31:59.026Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5313]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:31:59.031Z"}}
+{"type":"observation","content":{"index":18402},"metadata":{"timestamp":"2026-12-31T09:32:01.117Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18403},"metadata":{"timestamp":"2026-12-31T09:32:01.130Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:32:03.183Z"}}
+{"type":"observation","content":{"contextUsed":23937,"contextWindow":258400,"durationMs":4163},"metadata":{"timestamp":"2026-12-31T09:32:03.197Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5317]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:32:03.202Z"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:32:07.084Z"}}
+{"type":"observation","content":{"contextUsed":24163,"contextWindow":258400,"durationMs":3893},"metadata":{"timestamp":"2026-12-31T09:32:07.098Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5322]"}}
+{"type":"observation","content":{"index":18404},"metadata":{"timestamp":"2026-12-31T09:32:08.177Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:32:08.181Z"}}
+{"type":"observation","content":{"index":18405},"metadata":{"timestamp":"2026-12-31T09:32:12.001Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:32:12.938Z"}}
+{"type":"observation","content":{"contextUsed":24444,"contextWindow":258400,"durationMs":4759},"metadata":{"timestamp":"2026-12-31T09:32:12.944Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5326]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:32:12.949Z"}}
+{"type":"observation","content":{"index":18406},"metadata":{"timestamp":"2026-12-31T09:32:16.664Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18407},"metadata":{"timestamp":"2026-12-31T09:32:17.589Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:32:17.730Z"}}
+{"type":"observation","content":{"contextUsed":24667,"contextWindow":258400,"durationMs":4785},"metadata":{"timestamp":"2026-12-31T09:32:17.737Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5330]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:32:17.742Z"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:32:21.764Z"}}
+{"type":"observation","content":{"contextUsed":24888,"contextWindow":258400,"durationMs":4032},"metadata":{"timestamp":"2026-12-31T09:32:21.778Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5335]"}}
+{"type":"observation","content":{"index":18408},"metadata":{"timestamp":"2026-12-31T09:32:21.945Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:32:21.948Z"}}
+{"type":"thought","content":"@koopuluri’s stream has entries beyond the indexed cursor; i’ll catch the memory index up.","metadata":{"timestamp":"2026-12-31T09:32:27.270Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:32:27.277Z"}}
+{"type":"observation","content":{"contextUsed":25220,"contextWindow":258400,"durationMs":5341},"metadata":{"timestamp":"2026-12-31T09:32:27.292Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5339]"}}
+{"type":"observation","content":{"start":18396,"next":18409,"length":18409,"batches":1},"metadata":{"timestamp":"2026-12-31T09:32:29.844Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5341]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:32:29.848Z"}}
+{"type":"thought","content":"the memory index is caught up through @koopuluri’s index 18408. what would you like me to find in the history?","metadata":{"timestamp":"2026-12-31T09:32:36.968Z"}}
+{"type":"observation","content":{"contextUsed":25680,"contextWindow":258400,"durationMs":7134},"metadata":{"timestamp":"2026-12-31T09:32:36.984Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5344]"}}
+{"type":"observation","content":{"index":18409},"metadata":{"timestamp":"2026-12-31T09:32:54.365Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:32:54.375Z"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:32:57.653Z"}}
+{"type":"observation","content":{"contextUsed":25603,"contextWindow":258400,"durationMs":3292},"metadata":{"timestamp":"2026-12-31T09:32:57.670Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5348]"}}
+{"type":"observation","content":{"index":18410},"metadata":{"timestamp":"2026-12-31T09:32:58.487Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:32:58.491Z"}}
+{"type":"observation","content":{"index":18411},"metadata":{"timestamp":"2026-12-31T09:32:59.589Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"one new entry arrived in @koopuluri’s stream since the last indexing pass; i’ll catch the memory index up.","metadata":{"timestamp":"2026-12-31T09:33:03.043Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:33:03.049Z"}}
+{"type":"observation","content":{"contextUsed":25950,"contextWindow":258400,"durationMs":4568},"metadata":{"timestamp":"2026-12-31T09:33:03.063Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5352]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:33:03.068Z"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":1687,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:33:04.759Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5357]"}}
+{"type":"observation","content":{"start":18409,"next":18412,"length":18412,"batches":1},"metadata":{"timestamp":"2026-12-31T09:33:04.759Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5355]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:33:04.767Z"}}
+{"type":"observation","content":{"index":18412},"metadata":{"timestamp":"2026-12-31T09:33:04.799Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:33:08.566Z"}}
+{"type":"observation","content":{"contextUsed":26363,"contextWindow":258400,"durationMs":3811},"metadata":{"timestamp":"2026-12-31T09:33:08.581Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5360]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:33:08.585Z"}}
+{"type":"observation","content":{"index":18413},"metadata":{"timestamp":"2026-12-31T09:33:09.138Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18414},"metadata":{"timestamp":"2026-12-31T09:33:13.256Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"@koopuluri’s stream has a new entry beyond the indexed cursor; i’ll catch the memory index up.","metadata":{"timestamp":"2026-12-31T09:33:15.957Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:33:15.964Z"}}
+{"type":"observation","content":{"contextUsed":26879,"contextWindow":258400,"durationMs":7392},"metadata":{"timestamp":"2026-12-31T09:33:15.981Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5364]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:33:15.986Z"}}
+{"type":"observation","content":{"index":18415},"metadata":{"timestamp":"2026-12-31T09:33:16.744Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18416},"metadata":{"timestamp":"2026-12-31T09:33:17.546Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":1562,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:33:17.552Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5370]"}}
+{"type":"observation","content":{"start":18412,"next":18416,"length":18416,"batches":1},"metadata":{"timestamp":"2026-12-31T09:33:17.552Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5368]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:33:17.559Z"}}
+{"type":"observation","content":{"index":18417},"metadata":{"timestamp":"2026-12-31T09:33:20.521Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18418},"metadata":{"timestamp":"2026-12-31T09:33:20.650Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"@koopuluri’s stream has a new entry beyond the indexed cursor; i’ll catch the memory index up.","metadata":{"timestamp":"2026-12-31T09:33:23.108Z"}}
+{"type":"action","content":{"function":"call","args":{"tool":"@koopuluri/@π/tools/indexKoopuluri","input":{}},"reactToResult":true},"metadata":{"timestamp":"2026-12-31T09:33:23.113Z"}}
+{"type":"observation","content":{"contextUsed":27377,"contextWindow":258400,"durationMs":5569},"metadata":{"timestamp":"2026-12-31T09:33:23.131Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5375]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:33:23.135Z"}}
+{"type":"observation","content":{"contextUsed":null,"contextWindow":null,"durationMs":2100,"interrupted":true},"metadata":{"timestamp":"2026-12-31T09:33:25.239Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5381]"}}
+{"type":"observation","content":{"start":18416,"next":18419,"length":18419,"batches":1},"metadata":{"timestamp":"2026-12-31T09:33:25.239Z","function":"call","source":"@koopuluri/@π/@memory/@koopuluri/stream[5379]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:33:25.251Z"}}
+{"type":"observation","content":{"index":18419},"metadata":{"timestamp":"2026-12-31T09:33:26.807Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"observation","content":{"index":18420},"metadata":{"timestamp":"2026-12-31T09:33:26.836Z","function":"emit","source":"@koopuluri/events/experience/end"}}
+{"type":"thought","content":"what would you like me to find in @koopuluri’s history?","metadata":{"timestamp":"2026-12-31T09:33:28.533Z"}}
+{"type":"observation","content":{"contextUsed":27718,"contextWindow":258400,"durationMs":3293},"metadata":{"timestamp":"2026-12-31T09:33:28.547Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5384]"}}
+{"type":"action","content":{"function":"react","args":{}},"metadata":{"timestamp":"2026-12-31T09:33:28.552Z"}}
+{"type":"thought","content":"i’m ready to search @koopuluri’s history. what would you like me to find?","metadata":{"timestamp":"2026-12-31T09:33:32.634Z"}}
+{"type":"observation","content":{"contextUsed":27997,"contextWindow":258400,"durationMs":4094},"metadata":{"timestamp":"2026-12-31T09:33:32.649Z","function":"react","source":"@koopuluri/@π/@memory/@koopuluri/stream[5389]"}}
