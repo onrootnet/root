@@ -1,4 +1,4 @@
-# Publish stream records only.
+# Publish only stream records and the website.
 *
 !/.gitignore
 !/.gitattributes
@@ -6,6 +6,8 @@
 !@*/
 !stream/
 !**/stream/lines.jsonl
+!/website/
+!/website/**
 assets/
 .DS_Store
 .env*
