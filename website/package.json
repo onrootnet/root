@@ -4,10 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node scripts/snapshot.ts && next dev",
-    "build": "node scripts/snapshot.ts && next build",
+    "dev": "node scripts/ui.mjs && node scripts/snapshot.ts && next dev",
+    "build": "node scripts/ui.mjs && node scripts/snapshot.ts && next build",
     "start": "next start",
-    "test": "node --test tests/*.test.ts"
+    "test": "node scripts/ui.mjs && node --test tests/*.test.ts"
   },
   "dependencies": {
     "dompurify": "3.5.3",

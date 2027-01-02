@@ -8,3 +8,4 @@ next-env.d.ts
 /public/snapshot/
 /lib/manifest.json
 .vercel/
+/ui/

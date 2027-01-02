@@ -1,5 +1,5 @@
-import type { AgentPage } from './browse'
-import type { Experience, Line } from './types'
+import type { AgentPage } from '../ui/browse'
+import type { Experience, Line } from '../ui/types'
 import { indices, pageSize, selectionFor, type Agent } from './snapshot'
 
 export async function readPage<T extends Experience | Line>(name: string): Promise<T[]> {

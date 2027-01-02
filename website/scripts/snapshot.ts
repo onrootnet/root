@@ -2,8 +2,8 @@ import { createHash } from 'node:crypto'
 import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { pageSize, replay, settingsFor, viewer, type Snapshot } from '../lib/snapshot.ts'
-import { agentAddress, project } from '../lib/stream.ts'
-import type { Experience } from '../lib/types.ts'
+import { agentAddress, project } from '../ui/stream.ts'
+import type { Experience } from '../ui/types.ts'
 
 const out = 'public/snapshot'
 rmSync(out, { recursive: true, force: true })
@@ -36,6 +36,6 @@ function visit(address: string): Experience[] {
 
 const rows = visit(viewer)
 // Project once across page boundaries so receipts and historical edits match.
-const history = pages(project(rows, viewer, settingsFor(agents)))
+const history = pages(project(rows, viewer, settingsFor(agents)).lines)
 writeFileSync('lib/manifest.json', JSON.stringify({ agents, history } satisfies Snapshot))
 console.log(`${Object.keys(agents).length} agents, ${Object.values(agents).reduce((n, a) => n + a.length, 0)} experiences`)

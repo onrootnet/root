@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { route } from '../lib/browse.ts'
+import { route } from '../ui/browse.ts'
 import { indices, replay, selectionFor, settingsFor, viewer } from '../lib/snapshot.ts'
-import { project } from '../lib/stream.ts'
-import type { Experience } from '../lib/types.ts'
+import { project } from '../ui/stream.ts'
+import type { Experience } from '../ui/types.ts'
 
 function row(index: number, type: Experience['type'], content: unknown, metadata: Partial<Experience['metadata']> = {}): Experience {
   return { index, type, content, metadata: { timestamp: '2027-01-01T00:00:00Z', ...metadata } }
@@ -63,7 +63,7 @@ test('old point records and pointer deletion replay without executing other acti
 test('filtered history keeps standalone assets, messages and receipts, not browsing records', () => {
   const to = viewer + '/@π'
   const message = '@π hello'
-  const lines = project([
+  const { lines } = project([
     row(0, 'observation', { type: 'natural' }),
     row(1, 'thought', message),
     row(2, 'action', { function: 'message', args: { to, message } }),

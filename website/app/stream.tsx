@@ -1,13 +1,14 @@
 'use client'
-import { Fragment, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
-import { History, type HistoryActions } from './history'
-import { Reader } from './agent-page'
-import { route, type AgentPage } from '../lib/browse'
-import { agentAddress, lineAddress, shortAddress } from '../lib/stream'
+import { Breadcrumb, Profile, link } from '../ui/navigation'
+import { History, type HistoryActions } from '../ui/history'
+import { Reader } from '../ui/agent-page'
+import { route, type AgentPage } from '../ui/browse'
+import { agentAddress, lineAddress, shortAddress } from '../ui/stream'
 import { settingsFor, viewer, type Snapshot } from '../lib/snapshot'
 import { readPage, readSelection } from '../lib/read'
-import type { Experience, Line } from '../lib/types'
+import type { Experience, Line } from '../ui/types'
 import manifest from '../lib/manifest.json'
 
 const snapshot = manifest as unknown as Snapshot
@@ -15,13 +16,9 @@ const settings = settingsFor(snapshot.agents)
 const base = (process.env.NEXT_PUBLIC_R2_BASE_URL || 'https://pub-aa2eab2eaca0416baab4e3e5c6f9556c.r2.dev').replace(/\/+$/, '')
 const actions: HistoryActions = {
   settings,
-  assetURL: name => `${base}/${viewer}/stream/assets/${encodeURIComponent(name)}`,
+  assetURL: async name => `${base}/${viewer}/stream/assets/${encodeURIComponent(name)}`,
   copy: (first, last) => { void navigator.clipboard.writeText(lineAddress(viewer, first, last)).catch(() => {}) },
-  link: target => {
-    const local = route(target)
-    if (local?.resource && agentAddress.test(local.address)) window.open('/' + target, '_blank', 'noopener')
-    else if (/^https?:\/\//i.test(target)) window.open(target, '_blank', 'noopener,noreferrer')
-  }
+  link
 }
 
 function currentRoute() {
@@ -109,26 +106,16 @@ export default function Stream() {
   }, [ready, segment])
 
   if (!agent || !agentAddress.test(address)) return <main><div className="opening">unknown address</div></main>
-  const parts = address.split('/')
-  const breadcrumb = <nav className="address" aria-label="current address">{parts.map((name, i) =>
-    <Fragment key={i}>
-      {i > 0 && '/'}
-      {!resource && i === parts.length - 1 ? name : <a href={'/' + parts.slice(0, i + 1).join('/')}>{name}</a>}
-    </Fragment>
-  )}{resource && '/' + resource}</nav>
+  const breadcrumb = <Breadcrumb address={address} resource={resource}/>
   if (!resource) return <main>
     {breadcrumb}
-    <div className="profile">
-      {agent.type === 'artificial' && <a href={'/' + address + '/attention'}>attention</a>}
-      <a href={'/' + address + '/stream'}>stream</a>
-    </div>
+    <Profile address={address} type={agent.type}/>
   </main>
   return <main>
     {breadcrumb}
-    <section ref={host} className={filtered ? 'canvas' : 'canvas reader history' + (segment ? ' segment' : '')} aria-label={filtered ? undefined : resource}>
+    {filtered ? <section ref={host} className="canvas">
       {lines && <History rows={lines} actions={actions}/>}
-      {page && <Reader address={address} resource={resource} page={page} settings={settings} link={actions.link}/>}
-    </section>
+    </section> : <Reader host={host} address={address} resource={resource} page={page} settings={settings} link={link}/>}
     {!ready && <div className="opening">{notice || 'opening stream…'}</div>}
     {ready && notice && <div className="notice" role="status">{notice}</div>}
   </main>

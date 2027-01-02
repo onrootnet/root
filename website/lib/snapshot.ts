@@ -1,5 +1,5 @@
-import type { Selection } from './browse.ts'
-import type { Experience, Settings } from './types.ts'
+import type { Selection } from '../ui/browse.ts'
+import type { Experience, Settings } from '../ui/types.ts'
 
 export const viewer = '@koopuluri'
 export const pageSize = 100
