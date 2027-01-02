@@ -1,7 +1,7 @@
 import { resourcePattern } from './browse';
 import { messageCodeBlock } from './action-json';
 import type { Line, Settings } from './types';
-import {address, agentAddress, plain, expandedPattern, shortAddress, streamPattern, tags} from './stream';
+import {address, agentAddress, plain, expandedPattern, shortAddress, streamPattern} from './stream';
 
 import { Marked } from 'marked';
 import DOMPurify from 'dompurify';
@@ -45,15 +45,12 @@ function linkify(root: DocumentFragment, settings: Settings) {
   for (const node of nodes) {
     if (node.parentElement?.closest('a, code, pre')) continue;
     const text = node.data, spans = linkSpans(text).map(s => ({ ...s, label: shortAddress(s.label, settings.viewer) }));
-    for (const tag of tags(text, settings)) spans.push({...tag, label: shortAddress(tag.label, settings.viewer), href: '/' + tag.to});
-    spans.sort((a,b) => a.start - b.start);
     if (!spans.length) continue;
     const parts = document.createDocumentFragment();
     let end = 0;
     for (const span of spans) {
       parts.append(text.slice(end, span.start));
       const link = document.createElement('a'); link.href = span.href; link.textContent = span.label;
-      if (span.href.startsWith('/@')) link.className = 'recipient-tag';
       if (span.label !== span.href) link.title = span.href;
       parts.append(link); end = span.end;
     }
